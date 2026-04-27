@@ -1,0 +1,49 @@
+.featuredTitle {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 133%;
+  letter-spacing: -0.06em;
+  color: var(--black);
+}
+
+.img {
+  width: 669px;
+  height: 352px;
+}
+
+.data {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 143%;
+  color: var(--dark-grey);
+}
+
+.secTitle {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 143%;
+  letter-spacing: -0.04em;
+  color: var(--black);
+}
+
+.secDesc {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  color: var(--medium-grey);
+}
+
+.btn {
+  padding: 16px 48px;
+  width: 205px;
+  height: 56px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 133%;
+  color: var(--black);
+}

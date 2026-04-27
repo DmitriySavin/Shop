@@ -1,3 +1,17 @@
+:root {
+  --black: #232536;
+  --yellow: #ffd050;
+  --dark-grey: #4c4c4c;
+  --medium-grey: #6d6e76;
+  --purple: #592ea9;
+  --light: #fff;
+  --light-yellow: #fbf6ea;
+  --light-grey: #f4f4f4;
+  --lavender: #f4f0f8;
+  --font-family: "Inter", sans-serif;
+  --second-family: "Sen", sans-serif;
+}
+
 /* Указываем box sizing */
 *,
 *::before,
@@ -55,7 +69,7 @@ img {
 }
 
 /* Указываем понятную периодичность в потоке данных у article*/
-article>*+* {
+article > * + * {
   margin-top: 1em;
 }
 
@@ -66,4 +80,3 @@ textarea,
 select {
   font: inherit;
 }
-
